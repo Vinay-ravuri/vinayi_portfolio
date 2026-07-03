@@ -47,7 +47,7 @@ export default function EducationSection() {
   return (
     <section
       id="education"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #eff6ff 0%, #f0f9ff 40%, #ecfdf5 100%)' }}
     >
       {/* ── Animated background ── */}

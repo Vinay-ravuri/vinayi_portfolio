@@ -64,7 +64,7 @@ export default function ExperienceSection() {
   return (
     <section
       id="experience"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #fff7ed 0%, #fef3c7 40%, #fff1f2 100%)' }}
     >
       {/* ── Animated background ── */}

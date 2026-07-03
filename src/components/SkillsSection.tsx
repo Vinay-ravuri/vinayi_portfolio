@@ -246,7 +246,7 @@ export default function SkillsSection() {
   return (
     <section
       id="skills"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #ecfdf5 0%, #f0f9ff 40%, #faf5ff 100%)' }}
     >
       {/* ── Animated background ── */}

@@ -75,7 +75,7 @@ export default function CodingPlatformsSection() {
   return (
     <section
       id="coding"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #eff6ff 0%, #eef2ff 50%, #f5f3ff 100%)' }}
     >
       {/* ── Animated background ── */}

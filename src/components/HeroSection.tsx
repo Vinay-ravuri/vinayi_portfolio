@@ -79,7 +79,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative w-full h-screen flex items-center bg-[#FFFFFF] py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center bg-[#FFFFFF] py-20 overflow-hidden"
     >
       {/* 3D background elements & radial lighting glows */}
       <div className="absolute top-[20%] right-[10%] w-[35vw] h-[35vw] rounded-full bg-[#E11D48]/3 pointer-events-none blur-[140px]" />

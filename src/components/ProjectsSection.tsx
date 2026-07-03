@@ -153,7 +153,7 @@ export default function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #fff7ed 0%, #fdf4ff 50%, #eff6ff 100%)' }}
     >
       {/* ── Animated background ── */}

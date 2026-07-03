@@ -53,7 +53,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #faf5ff 0%, #f0f7ff 50%, #fff0f8 100%)' }}
     >
       {/* ── Animated background blobs ── */}

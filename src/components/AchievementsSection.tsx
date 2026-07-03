@@ -83,7 +83,7 @@ export default function AchievementsSection() {
   return (
     <section
       id="achievements"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #fdf4ff 0%, #fff7ed 40%, #f0fdf4 100%)' }}
     >
       {/* ── Animated background ── */}

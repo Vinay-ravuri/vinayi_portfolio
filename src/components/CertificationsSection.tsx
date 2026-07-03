@@ -95,7 +95,7 @@ export default function CertificationsSection() {
   return (
     <section
       id="certifications"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #fdf4ff 0%, #fff0f9 35%, #f0f9ff 70%, #f0fdf4 100%)' }}
     >
       {/* ── Animated background ── */}

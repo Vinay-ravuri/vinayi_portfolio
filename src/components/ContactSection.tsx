@@ -62,7 +62,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative w-full h-screen flex items-center py-20 overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen flex items-center py-20 overflow-hidden"
       style={{ background: 'linear-gradient(135deg, #fdf4ff 0%, #eff6ff 50%, #fff0f9 100%)' }}
     >
       {/* ── Animated background ── */}
